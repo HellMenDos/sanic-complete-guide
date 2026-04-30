@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sanic-complete-guide"
+version = "0.1.0"
+description = "Complete Sanic feature showcase"
+requires-python = ">=3.10"
+dependencies = [
+  "sanic>=24.6",
+  "sanic-ext>=23.12",
+  "sanic-testing>=24.6",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
